@@ -3,8 +3,8 @@
 Keeps the Tickerwire services awake by requesting them every 5 minutes from GitHub Actions
 (`.github/workflows/ping.yml`):
 
-- https://awire.pplx.app/port/5000/api/tape (news server — it only polls feeds and sends alerts while awake)
-- https://awire.pplx.app/
+- https://tickerwire.app/api/tape (news server — it only polls feeds and sends alerts while awake)
+- https://tickerwire.app/
 - https://tickerwire-verifier.onrender.com/health (Apple purchase verifier)
 
 GitHub runs scheduled workflows on a best-effort basis, so intervals can occasionally be longer than 5 minutes.

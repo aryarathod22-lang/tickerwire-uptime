@@ -17,8 +17,8 @@ jobs:
         run: |
           fail=0
           for url in \
-            https://awire.pplx.app/port/5000/api/tape \
-            https://awire.pplx.app/ \
+            https://tickerwire.app/api/tape \
+            https://tickerwire.app/ \
             https://tickerwire-verifier.onrender.com/health; do
             code=$(curl -sS -o /dev/null -w '%{http_code}' --retry 3 --retry-delay 10 --retry-all-errors --max-time 60 "$url") || code=000
             echo "$url -> $code"
